@@ -43,7 +43,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));}
 
 /* ---------- home ---------- */
-#home{justify-content:center;align-items:center;gap:28px;padding-block:24px}
+#home{justify-content:safe center;align-items:center;gap:28px;padding-block:24px;overflow-y:auto}
 #home h1{margin:0;font-size:clamp(34px,6vw,56px);font-weight:900;letter-spacing:.04em;text-align:center;text-wrap:balance}
 #home h1 small{display:block;font-size:.4em;font-weight:700;color:var(--muted);letter-spacing:.2em;margin-top:6px}
 .menu{display:grid;grid-template-columns:1fr;gap:16px;width:min(100%,760px)}
@@ -57,7 +57,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .menu .t{display:block;font-size:24px;font-weight:900;line-height:1.2}
 .menu .d{display:block;font-size:15px;color:var(--muted);margin-top:4px}
 .menu .step{display:block;font-size:12px;letter-spacing:.2em;color:var(--muted);margin-bottom:2px}
-.menu .ico.a{background:var(--ten)} .menu .ico.b{background:#c0392b} .menu .ico.c{background:var(--accent)} .menu .ico.d{background:#6b7a86}
+.menu .ico.a{background:var(--ten)} .menu .ico.b{background:#c0392b} .menu .ico.c{background:var(--accent)} .menu .ico.g{background:#6b7a86}
 .footnote{font-size:14px;color:var(--muted)}
 .footnote button{text-decoration:underline;padding:8px}
 
@@ -179,7 +179,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
   <h1>そうまの さんすう<small>くりさがりの ひきざん</small></h1>
   <div class="menu">
     <button data-mode="ten">
-      <span class="ico d">10</span>
+      <span class="ico g">10</span>
       <span><span class="step">じゅんび</span><span class="t">10から ひく</span><span class="d">10 − 7 みたいな もんだい</span></span>
     </button>
     <button data-mode="block">
